@@ -34,7 +34,7 @@ Each tool gets its own Python environment because their packages conflict.
 
 ### Student developers
 
-Caleb asked for backend work. The other assignments are guesses, so tell Leo if you'd rather do something else.
+Caleb asked for backend work. We'll fill in the rest once everyone has said what they'd like to do.
 
 | Person | Main job | First task |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ Caleb asked for backend work. The other assignments are guesses, so tell Leo if 
 | Caleb Mpungu | Backend and database | Draft the database tables (#16) |
 | Rudra Patel | TBD | TBD |
 | Prabas Dahal | TBD | TBD |
-| Kiara Johnson | TBD   | TBD |
+| Kiara Johnson | TBD | TBD |
 
 Manoj Neupane has worked on TomatoSeedCV and may be able to answer questions about it.
 
@@ -64,10 +64,10 @@ These roles come from the proposal.
 | When | Goal | Lead |
 | --- | --- | --- |
 | January | Everyone can run the empty app. Design and database agreed. | Leo, Caleb |
-| February | TomatoSeedCV works from upload to results, for whole seeds | Prabas, Rudra |
-| March | NeoPest works, including marking the ruler | Kiara, Rudra |
+| February | TomatoSeedCV works from upload to results, for whole seeds | TBD |
+| March | NeoPest works, including marking the ruler | TBD |
 | April | ActinTrackCV works. Users can log in and see past results. | Leo, Caleb |
-| May | Lab members try it. Results compared with hand measurements. | Kiara, everyone |
+| May | Lab members try it. Results compared with hand measurements. | Everyone |
 | June | Fixes, user guide, training materials, handoff | Everyone |
 
 ## Rules for results
