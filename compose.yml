@@ -1,0 +1,29 @@
+# For running the app on your own computer. The password here is only for local use.
+services:
+  database:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: plantai
+      POSTGRES_PASSWORD: plantai
+      POSTGRES_DB: plantai
+    volumes:
+      - database-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U plantai"]
+      interval: 2s
+      retries: 15
+
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://plantai:plantai@database:5432/plantai
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./backend:/app
+    depends_on:
+      database:
+        condition: service_healthy
+
+volumes:
+  database-data:

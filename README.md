@@ -51,6 +51,18 @@ This is the plan, not what's built.
 
 See [milestones](https://github.com/Sapkota-Lab/PlantAI-Forge/milestones) for progress.
 
+## Running it on your computer
+
+You need [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed and open.
+
+```
+docker compose up --build
+```
+
+Then open http://localhost:8000/health. You should see that the backend and database are both `ok`. The list of backend routes is at http://localhost:8000/docs.
+
+Press `Ctrl+C` to stop it. There's no website yet, only the backend and database.
+
 ## Working on this
 
 1. Pick an [issue](https://github.com/Sapkota-Lab/PlantAI-Forge/issues) from the current milestone and assign it to yourself
